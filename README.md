@@ -13,8 +13,11 @@ Fly from orbit through the clouds and dive beneath the waves in this single-play
 
 ## Offline play
 
-Download the repository ZIP, extract it and open docs/index.html in a WebGL-capable desktop browser. The HTML contains the playable build and bundled game code.
+Download the repository ZIP, extract it and open `index.html` in a WebGL-capable desktop browser. The HTML contains the playable build and bundled game code.
 
 ## Playtest feedback
+
+[Report a bug or suggest a feature](https://github.com/ACE1555/starwake/issues/new)
+
 
 When reporting a problem, include your browser, graphics hardware if known, the planet you visited and what happened just before the issue.
